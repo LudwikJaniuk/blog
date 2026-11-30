@@ -17,7 +17,7 @@ En session jag var på handlare om frigörande pedagogik. I Paulo Freires anda f
 
 ![Affisch](/assets/images/auditorium-cemus.jpg)
 
-Finlay Malcolm inledde andra dagen ([INSPELNING](https://youtu.be/QD8y211COAU)), han hade forskat på hur klimataktivism motiveras ut ett kristet perspektiv. Han jämförde "skapelsevårdare" med "skapelseprofeter". Jag fick under dagen höra många fascinerande livsöden. En cypriotisk luta. Jag fick vara med på en fascinerande diskussion om universiten, bör de räddas eller destitueras, med Isak Stoddard och [Lars Noväng](https://www.larsnovang.com/). Den avslutades ett strukturerat delande av berättelser, en så kallad "warm data lab" inspirerad av Nora Bateson.
+Finlay Malcolm inledde andra dagen ([INSPELNING](https://youtu.be/g2sP3cCbRQw)), han hade forskat på hur klimataktivism motiveras ut ett kristet perspektiv. Han jämförde "skapelsevårdare" med "skapelseprofeter". Jag fick under dagen höra många fascinerande livsöden. En cypriotisk luta. Jag fick vara med på en fascinerande diskussion om universiten, bör de räddas eller destitueras, med Isak Stoddard och [Lars Noväng](https://www.larsnovang.com/). Den avslutades ett strukturerat delande av berättelser, en så kallad "warm data lab" inspirerad av Nora Bateson.
 
 ![Man som spelar luta och sjunger](/assets/images/cyprian-lute.jpg)
 
