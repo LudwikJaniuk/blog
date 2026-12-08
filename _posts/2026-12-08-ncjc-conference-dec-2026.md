@@ -5,6 +5,8 @@ tags: svenska
 layout: default
 ---
 
+# Strategikonferens för Nordic Climate Justice Coalition i Kaaris, Finland
+
 ![Selfie framför lokalen](/assets/images/feenix-selfie.jpg)
 
 Jag deltog denna helg i en konferens mellan klimaträttvisegrupper i norden. Vi blev mottagna i ["Hub Feenix"](https://www.hubfeenix.fi/), ett gigantiskt gammalt finskt sanatorium som blivit omvandlat till en flerfunktionell ekoby. Den veganska maten var jättegod. Huset värmdes upp delvis, man fick gå i gulliga tofflor, och där fanns en verkstad med 3D-skrivare, flera artister bodde där på deltid, och naturen var underbar.  
