@@ -38,7 +38,7 @@ Vi kom fram till att en flygresa från Stockholm till Åbo släpper ut ungefär 
 Så, vad händer framåt? 
 
 * Initiativet [101 Demands](https://101demands.org/) kommer genomföra medborgarråd i Europa och gå ut på gatorna den 3 juli. 
-* Det finns en [stor rörelse mot datacenter och AI](https://downwithdatacenters.now/actions/dwdc-sweden.html), den 23 januari kommer det hållas demonstrationer i Sverige. 	
+* Det har blommat upp en stor [rörelse mot datacenter och AI](https://downwithdatacenters.now/actions/dwdc-sweden.html), den 23 januari kommer det hållas demonstrationer i Sverige. 	
 * På biodiversitetens dag 22 maj håller rebellmammorna i Göteborg en utklädd marsch.
 * I både Finland och Sverige forsätter frivilliga aktivister patrullera våra sista naturskogar och varna och blockera när företag som SCA gör olagliga kalhyggen.
 * Israels folkmord på palestinier fortsätter väl. Eller kan man vänta sig att regeringen har något samvete och talar ut och fördömer det, och sluta skicka vapen?
