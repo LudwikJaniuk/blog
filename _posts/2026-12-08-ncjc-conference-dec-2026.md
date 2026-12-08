@@ -11,6 +11,8 @@ Jag deltog denna helg i en konferens mellan klimaträttvisegrupper i norden. Vi 
 
 ![Selfie framför lokalen](/assets/images/feenix-selfie.jpg)
 
+## Fortsatt kamp
+
 Trots det hårdnande politiska klimatet fortsätter människor kämpa på i alla länder. För några veckor sedan hörde jag Andreas Malm prata om "klimatpolitikens död", hur makthavare inte alls pratar om klimatkrisen längre, utom möjligtvis vad gäller kortsiktiga plåster på såren. [Nu har Frankrike och Storbritannien portat honom från sina gränser](https://www.svt.se/kultur/svenske-aktivisten-andreas-malm-gripen-i-frankrike) ([se även denna artikel](https://novaramedia.com/2026/12/04/leftist-scholar-andreas-malm-arrested-by-french-police-disguised-as-uber-drivers/)). Han är inte den första. Länder som vi tänker på som demokratiska utövar politisk repression, och då är ingen av oss fri.
 
 Koalitionen, ["Nordic Climate Justice Coalition"](https://www.nordicclimatejustice.net/), har ett mål om att "slå hål på myten om de nordiska länderna som gröna och progressiva". Enligt Greta är detta viktigt att fokusera på därför att de nordiska länderna används som ett alibi för fortsatt internationell orättvisa och exploatering. Den flesta nordiska medborgare tror nog på den myten, och skulle göra bra i att lyssna på något avsnitt av ["Challenging Nordic Innocence" - en podd av Universitetet i Stavanger](https://podcastaddict.com/podcast/challenging-nordic-innocence-uis-podkast/5316074). 
@@ -27,6 +29,8 @@ Jag ser väl tre strömningar i klimatrörelsen idag. Om grundförutsättnignen 
 
 I slutändan valde vi inte någon av dessa vägar som "den rätta". Verklighetsuppfattningarna samexisterar, ibland kan de kanske skära sig, men kanske kan vi med olika uppfattningar ändå samverka mycket mer än jag trott. Jag märker ett mognande och ett ifrågasättande av våra antaganden. Ingen vill "bara" fortsätta upprepa någon sorts stereotyp av vad klimataktivism är, utan alla jag möter vill enträget hitta sätt att göra verklig skillnad - även om inte alla pratar samma språk om det de menar, vissa vänder sig med abstrakta teorier, andra förkroppsligar behovet av handling i praktiken. Det hölls en väldgit populär workshop om koalitionsbyggande med fackförbund, kyrkor, och så vidare. 
 
+## Lärdomar och workshops
+
 En grönländsk student som bor i Danmark berättade för mig om rasistiska personlighetstester som Danmark använder för att skilja Inuiters barn från sina föräldrar. Tänk att inte veta vad greklands drottning heter och bli klassad som mentalt nedsatt...
 
 Jag höll i en workshop om [holistisk säkerhet] - för vår säkerhet som människorättsförsvarare handlar inte bara om IT, utan om psykiska, sociala, och fysiska faktorer också. Själva ämnet vi jobbar med kan vara traumatiserande, hatiska kommentarer kan skada oss likväl som hackerattacker, och likaså om vi inte har förmågan att ta pauser.
@@ -37,7 +41,7 @@ Vi festade och skrattade mycket. Mitt i en brinnande klimatkatastrof, när 1.5-g
 
 Vi kom fram till att en flygresa från Stockholm till Åbo släpper ut ungefär lika mycket koldioxid som en färjeresa dit, om inte mindre, enligt klimatsmartsemester.se. Det förvånade mig! Man kan ju tänka "aldrig flyga", men verkligheten förvånar så ofta med sin komplexitet. Vi hade en sån tumregel på konferensen förresten: **Omfamna komplexiteten**. 
 
-Så, vad händer framåt? 
+## Så vad händer framåt? 
 
 * Initiativet [101 Demands](https://101demands.org/) kommer genomföra medborgarråd i Europa och gå ut på gatorna den 3 juli. 
 * Det har blommat upp en stor [rörelse mot datacenter och AI](https://downwithdatacenters.now/actions/dwdc-sweden.html), den 23 januari kommer det hållas demonstrationer i Sverige. 	
