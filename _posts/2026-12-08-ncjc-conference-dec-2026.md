@@ -17,7 +17,7 @@ Koalitionen, ["Nordic Climate Justice Coalition"](https://www.nordicclimatejusti
 
 ![Taken över konferenslokalen](/assets/images/feenix-roofs.jpg)
 
-## Tre läger
+## Tre strömningar
 
 Mitt mål för konferensen var att få folk att tänka enat kring klimatrörelsens långsiktiga mål, bli mer specifika i vad vi verkar för, och hur olika pusselbitar ska skapa en helhet. "Mission impossible." Samtalen gick ändå mycket bättre än de skulle ha kunnat gå, och jag är glad att jag lyckades be om hjälp med faciliteringen i tid. 
 
