@@ -29,9 +29,11 @@ I slutändan valde vi inte någon av dessa vägar som "den rätta". Verklighetsu
 
 En grönländsk student som bor i Danmark berättade för mig om rasistiska personlighetstester som Danmark använder för att skilja Inuiters barn från sina föräldrar. Tänk att inte veta vad greklands drottning heter och bli klassad som mentalt nedsatt...
 
-Jag höll i en workshop om holistisk säkerhet - för vår säkerhet som människorättsförsvarare handlar inte bara om IT, utan om psykiska, sociala, och fysiska faktorer också. Själva ämnet vi jobbar med är ett trauma i sig. Hatiska kommentarer kan skada oss likväl som hackerattacker, och likaså om vi inte har förmågan att ta pauser.
+Jag höll i en workshop om [holistisk säkerhet] - för vår säkerhet som människorättsförsvarare handlar inte bara om IT, utan om psykiska, sociala, och fysiska faktorer också. Själva ämnet vi jobbar med är ett trauma i sig. Hatiska kommentarer kan skada oss likväl som hackerattacker, och likaså om vi inte har förmågan att ta pauser.
 
 Vi festade och skrattade mycket. Mitt i en brinnande klimatkatastrof, när 1.5-gradersmålet har förlorats, och Sverige just förlängt en fascistisk regering, ja vad skulle vi göra om vi inte kunde glädjas tillsammans med varandra samtidigt som vi fortsätter göra vårt bästa? Författaren och rebellmamman Leandra Caldaruo läste en dikt tillsammans med mig, hon hjälpte mig också balansera över en smal planka i isvatten. [Hennes bok "Maktskuggor" låter riktigt spännande.](https://www.bokus.com/bok/9789190085905/maktskuggor)
+
+![Leandra och jag på bryggan i sjön](/assets/images/feenix-ice.jpg)
 
 Vi kom fram till att en flygresa från Stockholm till Åbo släpper ut ungefär lika mycket koldioxid som en färjeresa dit, om inte mindre, enligt klimatsmartsemester.se. Det förvånade mig! Man kan ju tänka "aldrig flyga", men verkligheten förvånar så ofta med sin komplexitet. Vi hade en sån tumregel på konferensen förresten: **Omfamna komplexiteten**. 
 
