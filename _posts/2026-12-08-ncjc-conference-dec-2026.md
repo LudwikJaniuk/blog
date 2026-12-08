@@ -7,15 +7,15 @@ layout: default
 
 # Strategikonferens för Nordic Climate Justice Coalition i Kaaris, Finland
 
+Jag deltog denna helg i en konferens mellan klimaträttvisegrupper i norden. Vi blev mottagna i ["Hub Feenix"](https://www.hubfeenix.fi/), ett gigantiskt gammalt finskt sanatorium som blivit omvandlat till en flerfunktionell ekoby. Den veganska maten var jättegod. Huset värmdes upp delvis, man fick gå i gulliga tofflor, och där fanns en verkstad med 3D-skrivare, flera artister bodde där på deltid, och naturen var underbar. 
+
 ![Selfie framför lokalen](/assets/images/feenix-selfie.jpg)
-
-Jag deltog denna helg i en konferens mellan klimaträttvisegrupper i norden. Vi blev mottagna i ["Hub Feenix"](https://www.hubfeenix.fi/), ett gigantiskt gammalt finskt sanatorium som blivit omvandlat till en flerfunktionell ekoby. Den veganska maten var jättegod. Huset värmdes upp delvis, man fick gå i gulliga tofflor, och där fanns en verkstad med 3D-skrivare, flera artister bodde där på deltid, och naturen var underbar.  
-
-![Taken över konferenslokalen](/assets/images/feenix-roofs.jpg)
 
 Trots det hårdnande politiska klimatet fortsätter människor kämpa på i alla länder. För några veckor sedan hörde jag Andreas Malm prata om "klimatpolitikens död", hur makthavare inte alls pratar om klimatkrisen längre, utom möjligtvis vad gäller kortsiktiga plåster på såren. [Nu har Frankrike och Storbritannien portat honom från sina gränser](https://www.svt.se/kultur/svenske-aktivisten-andreas-malm-gripen-i-frankrike)[2](https://novaramedia.com/2026/12/04/leftist-scholar-andreas-malm-arrested-by-french-police-disguised-as-uber-drivers/). Han är inte den första. Länder som vi tänker på som demokratiska utövar politisk repression, och då är ingen av oss fri.
 
 Koalitionen, "Nordic Climate Justice Coalition", har ett mål om att "slå hål på myten om de nordiska länderna som gröna och progressiva". Enligt Greta är detta viktigt att fokusera på därför att de nordiska länderna används som ett alibi för fortsatt internationell orättvisa och exploatering. Den flesta nordiska medborgare tror nog på den myten, och skulle göra bra i att lyssna på något avsnitt av ["Challenging Nordic Innocence" - en podd av Universitetet i Stavanger.](https://podcastaddict.com/podcast/challenging-nordic-innocence-uis-podkast/5316074). 
+
+![Taken över konferenslokalen](/assets/images/feenix-roofs.jpg)
 
 Mitt mål för konferensen var att få folk att tänka enat kring klimatrörelsens långsiktiga mål, bli mer specifika i vad vi verkar för, och hur olika pusselbitar ska skapa en helhet. "Mission impossible." Samtalen gick ändå mycket bättre än de skulle ha kunnat gå, och jag är glad att jag lyckades be om hjälpt i tid. 
 
