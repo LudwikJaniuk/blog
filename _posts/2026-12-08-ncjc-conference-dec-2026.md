@@ -5,10 +5,11 @@ tags: svenska
 layout: default
 ---
 
+![Selfie framför lokalen](/assets/images/feenix-selfie.jpg)
+
 Jag deltog denna helg i en konferens mellan klimaträttvisegrupper i norden. Vi blev mottagna i ["Hub Feenix"](https://www.hubfeenix.fi/), ett gigantiskt gammalt finskt sanatorium som blivit omvandlat till en flerfunktionell ekoby. Den veganska maten var jättegod. Huset värmdes upp delvis, man fick gå i gulliga tofflor, och där fanns en verkstad med 3D-skrivare, flera artister bodde där på deltid, och naturen var underbar.  
 
 ![Taken över konferenslokalen](/assets/images/feenix-roofs.jpg)
-![Lerfigurer](/assets/images/feenix-clay1.jpg)
 
 Trots det hårdnande politiska klimatet fortsätter människor kämpa på i alla länder. För några veckor sedan hörde jag Andreas Malm prata om "klimatpolitikens död", hur makthavare inte alls pratar om klimatkrisen längre, utom möjligtvis vad gäller kortsiktiga plåster på såren. [Nu har Frankrike och Storbritannien portat honom från sina gränser](https://www.svt.se/kultur/svenske-aktivisten-andreas-malm-gripen-i-frankrike)[2](https://novaramedia.com/2026/12/04/leftist-scholar-andreas-malm-arrested-by-french-police-disguised-as-uber-drivers/). Han är inte den första. Länder som vi tänker på som demokratiska utövar politisk repression, och då är ingen av oss fri.
 
@@ -18,7 +19,7 @@ Mitt mål för konferensen var att få folk att tänka enat kring klimatrörelse
 
 Jag ser ett antal strömningar i dagens klimatrörelse i Sverige. Om grundförutsättnignen är att man tagit in klimatkrisen och står för rättvisa, då är det rimligt att tycka att vi behöver eskalera ännu mer, att för varje förlorad dag som systemet fortsätter som vanligt så bränner vi våra sista chanser för värdigt liv på jorden. Man kan också komma fram till att mer eskalation i sig helt enkelt inte räcker som medel, och att det finns mer potential i att engagera sig med staten, i att försöka vinna val och bygga alternativ, på något sätt. Slutligen kan man komma fram till att det är omöjligt att i det stora ändra riktningen på det globaliserade samhällets tillväxt- och kraschbana - men ändå se ett ansvar i att minska lidande på vägen, i det lilla eller lite mer strukturerat. 
 
-![Selfie framför lokalen](/assets/images/feenix-selfie.jpg)
+![Lerfigurer](/assets/images/feenix-clay1.jpg)
 
 I slutändan valde vi inte någon av dessa vägar som "den rätta". Verklighetsuppfattningarna samexisterar, ibland kan de kanske skära sig, men kanske kan vi med olika uppfattningar ändå samverka mycket mer än jag trott. Jag märker ett mognande och ett ifrågasättande av våra antaganden. Ingen vill "bara" fortsätta upprepa någon sorts stereotyp av vad klimataktivism är, utan alla jag möter vill enträget hitta sätt att göra verklig skillnad - även om inte alla pratar samma språk om det de menar, vissa vänder sig med abstrakta teorier, andra förkroppsligar att praktisk handling i slutändan behövs oavsett. 
 
