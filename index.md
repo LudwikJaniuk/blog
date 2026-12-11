@@ -11,5 +11,5 @@ I am a full-time climate activist in Sweden. Earlier, I worked for Oracle in the
         <li><a href="https://veronikaosterberg.substack.com/">Veronika Österberg</a></li>
         <li><a href="https://henrikgreen.substack.com/">Henrik Green</a></li>
         <li><a href="https://www.patreon.com/cw/jonas_lundstrom">Jonas Lundström</a></li>
-        <li><a href="https://chunksofchange.substack.com/">Isabell McAllister</a></li>
+        <li><a href="https://chunksofchange.substack.com/">Isabelle McAllister</a></li>
 </ul>
