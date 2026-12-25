@@ -15,15 +15,15 @@ Om du vill att jag ska göra undefär likande saker i ett år till, så borde du
 
 ## Januari (1 blogg):
 
-Min första månad i Malmö. Förberedelser inför Olydig Folkomröstning (OFOR), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Jag möter gatugitarristen Eric. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig.
+Min första månad i Malmö. Förberedelser inför Olydig Folkomröstning (OFOR), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig. Ett av mina första minnen är att jag lär mig plocka tång.
+
+![Demonstration i Stockholm](/assets/images/tang.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## Februari (1 blogg): 
 
 OFOR igång. Hur ska vi få 50 000 röster? Jag affischerar mycket. En gång blir någon gubbe hotfull, men för det mesta går det bra. Jag åker till Falun på [Nordiska Klimaträttvisekoalitionens (NCJC)](https://www.nordicclimatejustice.net/nordic-activism-news/crazy-news) läger. Jag skriver mycket i många små facebook-grupper för att hitta katoliker som bryr sig om klimatet.
 
-
 ![OFOR-affischer på Limhamn](/assets/images/ofor-posters.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
-
 
 ## Mars (0 bloggar) 
 
@@ -33,14 +33,19 @@ OFOR-arbetet fortsätter på full rulle. Små eller större aktioner för att sy
 
 Intensiva OFOR-veckor i Stockholm. Ny ska vi synas, med gigantiska banderoller och mediala aktioner. Jag är på stan i princip varje dag. Jag skriver en motion till årsmötet för Caritas, Katolska Kyrkans biståndsorganisation, och ber dem bjuda in klimataktivister till Kyrkan mer. Motionen får bifall.
 
+![Demonstration i Stockholm](/assets/images/ofor-klattring.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
+![Demonstration i Stockholm](/assets/images/ofor-stuga.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
 ## Maj (2 bloggar)
 
-OFOR avslutas. Jag jobbar hår för att upprätthålla energin i kyrkonätverket, ordnar zoom-möten med några veckors mellanrum. Försöker hjälpa folk att våga vara synliga i sin församling. Jag arbetar med rörelsestrategi under tiden - läser in mig på vad olika tänkare säger. .
+Innan OFOR avslutas deltar jag i ett världsrekordförsök i blindsimultanschack. Jag jobbar hårt för att upprätthålla energin i kyrkonätverket, ordnar zoom-möten med några veckors mellanrum. Försöker hjälpa folk att våga vara synliga i sin församling. Jag arbetar med rörelsestrategi under tiden - läser in mig på vad olika tänkare säger. Jag deltar i massaktionen [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) i Tyskland - konfrontation med polis men ingen arrestering. 
+
+![Demonstration i Stockholm](/assets/images/ofor-maj.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## Juni (4 bloggar)
 
-Jag deltar i massaktionen [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) i Tyskland - konfrontation med polis men ingen arrestering. Jag [åker till Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html) med Ta Tillbaka Framtiden och kampanjar om miljardärskatt - blir bortsläpad av polis men ej misstänkt för brott. Jag fortsätter jobba på [klimatkalendern.nu](klimatkalendern.nu). 
-
+Jag [åker till Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html) med Ta Tillbaka Framtiden och kampanjar om miljardärskatt - blir bortsläpad av polis men ej misstänkt för brott. Jag fortsätter jobba på [klimatkalendern.nu](klimatkalendern.nu). Jag lär mig att Gotlands grundvatten hotas av Heidelberg.
 
 ![Civilpoliser avbryter min sång under Magdalena Anderssons tal](/assets/images/almedalen-poliser.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
