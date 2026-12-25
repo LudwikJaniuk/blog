@@ -11,7 +11,6 @@ Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort 
 Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det kan du göra genom att prata med mig, eller på  buymeacoffee.com/janiuk. 
 </details>
 <br />
-<br />
 
 ## Januari (1 blogg):
 
