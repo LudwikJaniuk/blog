@@ -90,7 +90,6 @@ Det var det, i grova drag! Tänk dock på att
 
 Om det varit bra eller dåligt får du sia om, likaså om jag istället borde gjort något annat. Men faktum är att jag bara hade kunnat göra en bråkdel av det här om jag suttit på ett jobb. Jag är **enormt tacksam** till dem som stöttat mig ekonomiskt under 2026, samt till dem som stöttat mig emotionellt. 
 
-# Vill du vara med nästa år?
+# Hjälp mig kunna fortsätta
 
-Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det jag ber om är inte välgörenhet. Det finns andra som behöver pengar långt mer än jag. Det handlar om att använda sina resurser till att få någonting att ske, att skapa en möjlighet. När du stöttar mig så gör vi något tillsammans. Jag vill gärna fortsätta, men det är bara möjligt i längden om tillräckligt många människor väljer att låta mig göra det genom att skänka pengar. By the way - det händer ofta att jag själv stöttar andra klimataktivister också som är i behov, eller hjälper sådana som fått böter elelr skadestånd.
-
+Om du vill att jag ska göra ungefär likande saker i ett år till, och har råd till det, så borde du överväga att sponsra mig med en slant i månaden. Det är inte välgörenhet - när du stöttar mig möjliggör du att jag ska lägga min tid på det här på heltid, vilket är ett mycket mer effektivt sätt att jobba. Om du överväger det och kanske har några frågor - hör av dig till mig så pratar vi om det. Självklart trappar du ner och avslutar när du vill.
