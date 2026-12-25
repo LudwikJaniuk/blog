@@ -34,7 +34,7 @@ Intensiva OFOR-veckor i Stockholm. Ny ska vi synas, med gigantiska banderoller o
 
 ## Maj (2 bloggar)
 
-Innan OFOR avslutas deltar jag i ett världsrekordförsök i blindsimultanschack. Jag jobbar hårt för att energin i kyrkonätverket ska växa, ordnar zoom-möten med några veckors mellanrum, och försöker hjälpa folk att våga vara synliga i sin församling. Jag arbetar med rörelsestrategi under tiden - läser in mig på vad olika tänkare säger. Jag deltar i massaktionen [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) i Tyskland - 3000 personer stänget tillsammans ner gasproduktion och vapentillverkning. 
+Innan OFOR avslutas deltar jag i ett världsrekordförsök i blindsimultanschack. Jag jobbar hårt för att energin i kyrkonätverket ska växa, ordnar zoom-möten med några veckors mellanrum, och försöker hjälpa folk att våga vara synliga i sin församling. Jag arbetar med rörelsestrategi under tiden - läser in mig på vad olika tänkare säger. Jag deltar i massaktionen [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) i Tyskland - 3000 personer stänger tillsammans ner gasproduktion och vapentillverkning. 
 
 ![Schackrekord](/assets/images/ofor-maj.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
