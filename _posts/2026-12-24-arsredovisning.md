@@ -38,11 +38,14 @@ Innan OFOR avslutas deltar jag i ett världsrekordförsök i blindsimultanschack
 
 ![Schackrekord](/assets/images/ofor-maj.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
+
 ## Juni (4 bloggar)
 
 Jag [åker till Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html) med Ta Tillbaka Framtiden och kampanjar om miljardärskatt - civilpoliser avbryter vår sång under Magdalena Anderssons tal. Jag lär mig att Gotlands grundvatten hotas av Heidelberg. Jag fortsätter jobba på [klimatkalendern.nu](klimatkalendern.nu).
 
 ![Civilpoliser avbryter min sång under Magdalena Anderssons tal](/assets/images/almedalen-poliser.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
+![Vi pratade med alla om miljardärskatt](/assets/images/beskatta-miljardarer.jpeg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## Juli (2 bloggar) 
 
