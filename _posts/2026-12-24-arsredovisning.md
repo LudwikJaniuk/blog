@@ -57,6 +57,8 @@ Jag [åker till Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsa
 
 Jag kallar samman ett gäng katoliker för att delta i Den Stora Klimatdemonstrationen i Stockholm, där 50 000 människor samlas.
 
+![Katolska Kyrkan på den stora klimatdemonstrationen](/assets/images/katoliker.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
 ## September (3 bloggar)
 
 Skapelsetid! Tack vare gedigna förberedelser under året ordnar flertalet katolska församlingar firanden och tacksägelser för att uppmärksamma vårt ansvar om jorden. Jag testar att knacka dörr i valkampanjen. Jag kröner mitt år med att åka till Jyväskylä i Finland och [spraya ner fossilföretaget Neovas kontor](https://blog.janiuk.se/2026/09/05/jag-har-sprayat-ner-neovas-kontor.html) med [röd vattenlöslig färg](https://blog.janiuk.se/2026/09/09/dlaczego-pomalowalem-na-czerwono-biuro-neovy-sv.html) - 30 timmar i häkte och misstanke om grov skadegörelse.
@@ -71,9 +73,14 @@ Fortsatt arbete med att träna upp nya volontärer på klimatkalendern.nu. Mer s
 
 Jag håller en presentation för en pensionärsförening om min aktivistresa. Deltar i panelsamtal om heltidsaktivism. Deltar i ClimateExistence på CEMUS i Uppsala.
 
+![Föreläsning i Uppsala](/assets/images/climate-existence.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
+
 ## December (2 bloggar)
 
-Jag förbereder en stor del av programmet för nästa NCJC-konferens i Finland. Arbetet med klimatkalendern.nu och katolska kyrkan fortsätter. Jag tar på mig ett formellt ledarskapsuppdrag inför 2027.
+Jag förbereder en stor del av programmet för nästa NCJC-konferens i Finland. Jag tar på mig ett formellt ledarskapsuppdrag inför 2027.
+
+![Selfie på hub Feenix](/assets/images/feenix-selfie.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 # Tack för i år!
 
