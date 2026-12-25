@@ -4,11 +4,12 @@ date: 2026-12-25
 tags: svenska
 ---
 
-# Årsredovisning 2026
+Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort sammanfattning av vad jag har gjort under året.
 
-Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort sammanfattning av vad jag har gjort under året. Tänk på att:
- * Det här är de mest synliga highlights, men långtifrån allt. Det mesta arbete är otaliga möten, chattar, förberedelser, läsande, lyssnande, och känslor. 
- * Jag skriver i "jag"-form, men nästan allt är saker som jag åstadkommit tillsammans med, och tack vare, andra människor. Organisering och samhällspåverkan är väldigt socialt.
+<details>
+<summary><b>Var med nästa år - stötta mig ekonomiskt</b></summary>
+Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det kan du göra genom att prata med mig, eller på  buymeacoffee.com/janiuk. 
+</details>
 
 ## Januari (1 blogg):
 
@@ -69,16 +70,19 @@ Jag håller en presentation för en pensionärsförening om min aktivistresa. De
 
 Jag förbereder en stor del av programmet för nästa NCJC-konferens i Finland. Arbetet med klimatkalendern.nu och katolska kyrkan fortsätter. Jag tar på mig ett formellt ledarskapsuppdrag inför 2027.
 
+# Tack för i år!
 
+Det var det, i grova drag! Tänk dock på att
+ * Det här är de mest synliga highlights, men långtifrån allt. Det mesta arbete är otaliga möten, chattar, förberedelser, läsande, lyssnande, och känslor. 
+ * Jag skriver i "jag"-form, men nästan allt är saker som jag åstadkommit tillsammans med, och tack vare, andra människor. Organisering och samhällspåverkan är väldigt socialt.
 
-Det var det, i grova drag! Om det varit bra eller dåligt får du sia om, likaså om jag istället borde gjort något annat. Berätta gärna för mig. Men faktum är att jag bara hade kunnat göra en bråkdel av det här om jag suttit på ett jobb. Jag är enormt tacksam till dem som **stöttat mig ekonomiskt under 2026**, samt till dem som **stöttat mig emotionellt**. 
+Om det varit bra eller dåligt får du sia om, likaså om jag istället borde gjort något annat. Men faktum är att jag bara hade kunnat göra en bråkdel av det här om jag suttit på ett jobb. Jag är **enormt tacksam** till dem som stöttat mig ekonomiskt under 2026, samt till dem som stöttat mig emotionellt. 
 
 ## Vad har allt detta lett till?
 
 Det är viktigt att skilja på aktiviteter och resultat: Vad som spelar roll är inte hur mycket besvär jag gör mig, utan om det leder till någon förändring. Jag önskar att jag kunde säga att jag med vetenskaplig säkerhet har förhindrat 0.00001 grader av uppvärmning, eller förkortat nästa sommars värmeböljor med en enda timme. Lyxen av en sån feedback har jag tyvärr inte, på grund av klimatkrisens globala natur och hur komplexa sociala system är. 
 
 I brist på direkt feedback söker jag ersättningar. Detta kan vara genomslag i media, statistiska undersökningar, eller politiska beslut som fattas eller uteblir. Jag engagerar mig i rörelser som visat att de i alla fall får igenom just detta, och jag fortsätter jobba på att skärpa min teoretiska vision av hur klimatrörelsen ska nå sina mål, och vad dessa mål ens bör vara, specifikt.
-
 
 # Vill du vara med nästa år?
 
