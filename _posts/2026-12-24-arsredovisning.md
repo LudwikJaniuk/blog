@@ -92,4 +92,4 @@ Om det varit bra eller dåligt får du sia om, likaså om jag istället borde gj
 
 # Hjälp mig kunna fortsätta
 
-Om du vill att jag ska göra ungefär likande saker i ett år till, och har råd till det, så borde du överväga att sponsra mig med en slant i månaden. Det är inte välgörenhet - när du stöttar mig möjliggör du att jag ska lägga min tid på det här på heltid, vilket är ett mycket mer effektivt sätt att jobba. Om du överväger det och kanske har några frågor - hör av dig till mig så pratar vi om det. Självklart trappar du ner och avslutar när du vill.
+Om du vill att jag ska göra ungefär likande saker i ett år till, och har råd till det, så borde du överväga att sponsra mig med en slant i månaden. Det är inte välgörenhet - när du stöttar mig möjliggör du att jag ska lägga min tid på det här på heltid, vilket är ett mycket mer effektivt sätt att jobba. Om du överväger det och kanske har några frågor - hör av dig till mig så pratar vi om det. Självklart trappar du ner eller avslutar när du vill.
