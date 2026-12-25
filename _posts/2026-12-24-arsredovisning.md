@@ -13,7 +13,7 @@ Om du vill att jag ska göra undefär likande saker i ett år till, så borde du
 
 ## Januari (1 blogg):
 
-Min första månad i Malmö. Förberedelser inför Olydig Folkomröstning (OFOR), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Jag möter gatugitarristen Eric. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig..
+Min första månad i Malmö. Förberedelser inför Olydig Folkomröstning (OFOR), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Jag möter gatugitarristen Eric. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig.
 
 ## Februari (1 blogg): 
 
