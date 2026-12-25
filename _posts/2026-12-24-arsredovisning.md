@@ -7,9 +7,11 @@ tags: svenska
 Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort sammanfattning av vad jag har gjort under året.
 
 <details>
-<summary><b>Var med nästa år - stötta mig ekonomiskt</b></summary>
+<summary><b>Var med nästa år - stötta mig ekonomiskt (klicka här)</b></summary>
 Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det kan du göra genom att prata med mig, eller på  buymeacoffee.com/janiuk. 
 </details>
+<br />
+<br />
 
 ## Januari (1 blogg):
 
