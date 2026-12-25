@@ -22,7 +22,7 @@ OFOR igång. Hur ska vi få 50 000 röster? Jag affischerar mycket. En gång bli
 
 OFOR-arbetet fortsätter på full rulle. Små eller större aktioner för att synliggöra folkomröstningen om torvbrytning. Flygbladsutdelning. Jag arrangerar en utbildning i att prata med folk på gatan.  Jag lär mig superkraften i ringlistor, vilket jag ska andvända i kyrkoarbetet under året. Jag och Björn håller i tre onlinemöten för katolska kyrkan i Sverige på temana "Den katolska ekologin", "Ekologisk omvändelse", och "Ett enklare liv". I malmö deltar jag i en demonstration som heter "Rör inte det permantenda uppehållstillståndet" (men tidö-regeringen rör ändå det permanenta uppehållstillståndet).
 
-![OFOR-affischer på Limhamn](/assets/images/permanenta-uppehallstillstandet.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+![Demonstration, rör inte det permanenta uppehållstillståndet](/assets/images/permanenta-uppehallstillstandet.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## April (4 bloggar)
 
