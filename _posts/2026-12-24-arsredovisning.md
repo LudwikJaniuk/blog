@@ -6,12 +6,6 @@ tags: svenska
 
 Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort sammanfattning av vad jag har gjort under året.
 
-<details>
-<summary><b>Var med nästa år - stötta mig ekonomiskt (klicka här)</b></summary>
-Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det kan du göra genom att prata med mig, eller på  buymeacoffee.com/janiuk
-</details>
-<br />
-
 ## Januari (1 blogg):
 
 Min första månad i Malmö. Förberedelser inför [Olydig Folkomröstning (OFOR)](https://olydigfolkomrostning.se/), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig. Ett av mina första minnen är att jag lär mig plocka tång.
