@@ -90,12 +90,6 @@ Det var det, i grova drag! Tänk dock på att
 
 Om det varit bra eller dåligt får du sia om, likaså om jag istället borde gjort något annat. Men faktum är att jag bara hade kunnat göra en bråkdel av det här om jag suttit på ett jobb. Jag är **enormt tacksam** till dem som stöttat mig ekonomiskt under 2026, samt till dem som stöttat mig emotionellt. 
 
-## Vad har allt detta lett till?
-
-Det är viktigt att skilja på aktiviteter och resultat: Vad som spelar roll är inte hur mycket besvär jag gör mig, utan om det leder till någon förändring. Jag önskar att jag kunde säga att jag med vetenskaplig säkerhet har förhindrat 0.00001 grader av uppvärmning, eller förkortat nästa sommars värmeböljor med en enda timme. Lyxen av en sån feedback har jag tyvärr inte, på grund av klimatkrisens globala natur och hur komplexa sociala system är. 
-
-I brist på direkt feedback söker jag ersättningar. Detta kan vara genomslag i media, statistiska undersökningar, eller politiska beslut som fattas eller uteblir. Jag engagerar mig i rörelser som visat att de i alla fall får igenom just detta, och jag fortsätter jobba på att skärpa min teoretiska vision av hur klimatrörelsen ska nå sina mål, och vad dessa mål ens bör vara, specifikt.
-
 # Vill du vara med nästa år?
 
 Om du vill att jag ska göra undefär likande saker i ett år till, så borde du överväga att sponsra mig med en slant i månaden. Det jag ber om är inte välgörenhet. Det finns andra som behöver pengar långt mer än jag. Det handlar om att använda sina resurser till att få någonting att ske, att skapa en möjlighet. När du stöttar mig så gör vi något tillsammans. Jag vill gärna fortsätta, men det är bara möjligt i längden om tillräckligt många människor väljer att låta mig göra det genom att skänka pengar. By the way - det händer ofta att jag själv stöttar andra klimataktivister också som är i behov, eller hjälper sådana som fått böter elelr skadestånd.
