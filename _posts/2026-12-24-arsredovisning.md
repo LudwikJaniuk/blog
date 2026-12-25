@@ -46,7 +46,7 @@ Jag [åker till Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html
 
 ## Juli (2 bloggar) 
 
-Jag [åker till Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsas.html) och stoppar torvbrytning - bortkörd av polis och misstänkt för grovt olaga intrång, om jag minns rätt.
+Jag [åker till Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsas.html) och stoppar torvbrytning - bortkörd av polis och misstänkt för grovt olaga intrång, om jag minns rätt. Efter det tar jag en veckas aktivist-semester.
 
 ![Jag, ovanpå en torvbrytningsmaskin](/assets/images/grimsas-maskin-2026.jpeg){:style="display:block; margin-left:auto; margin-right:auto"}
 
