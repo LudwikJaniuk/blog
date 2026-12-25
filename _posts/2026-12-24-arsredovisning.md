@@ -6,13 +6,13 @@ tags: svenska
 
 Detta har har varit mitt första år som heltidsaktivist. Jag vill dela en kort sammanfattning av vad jag har gjort under året.
 
-## Januari (1 blogg):
+## Januari (1 blogg)
 
 Min första månad i Malmö. Förberedelser inför [Olydig Folkomröstning (OFOR)](https://olydigfolkomrostning.se/), Återställ Våtmarkers stora demokratiprojekt. Jag kartlägger och kontaktar möjliga samarbetspartners. Björn Engdahl OP och jag [publicerar ett upprop](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) i hela katolska kyrkan i Sverige, där vi skriver att jakten på fossila bränslen orsakar krig. Ett av mina första minnen är att jag lär mig plocka tång.
 
 ![Demonstration i Stockholm](/assets/images/tang.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
-## Februari (1 blogg): 
+## Februari (1 blogg)
 
 OFOR igång. Hur ska vi få 50 000 röster? Jag affischerar mycket. En gång blir någon gubbe hotfull, men för det mesta går det bra. Jag åker till Falun på [Nordiska Klimaträttvisekoalitionens (NCJC)](https://www.nordicclimatejustice.net/nordic-activism-news/crazy-news) läger. Jag skriver mycket i många små facebook-grupper för att hitta katoliker som bryr sig om klimatet.
 
