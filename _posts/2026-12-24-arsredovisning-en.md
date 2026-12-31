@@ -24,26 +24,28 @@ The work with OFOR is in full swing—a series of actions, both large and small,
 
 ## April (4 blog posts)
 
-An intense few weeks with OFOR in Stockholm. We’re making our presence felt—unfurling massive banners and carrying out media-focused actions. I’m out in the city practically every day. I also submit a motion to the annual meeting of Caritas—the Catholic Church’s aid organization—proposing that they invite more climate activists into the Church. The motion is approved. ![Demonstration in Stockholm](/assets/images/ofor-klattring.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+An intense few weeks with OFOR in Stockholm. We’re making our presence felt—unfurling massive banners and carrying out media-focused actions. I’m out in the city practically every day. I also submit a motion to the annual meeting of "Caritas"—the Catholic Church’s aid organization—proposing that they invite more climate activists into the Church. The motion is approved. ![Demonstration in Stockholm](/assets/images/ofor-klattring.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Demonstration in Stockholm](/assets/images/ofor-stuga.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## May (2 blog posts)
 
-Before OFOR concludes, I take part in a world record attempt for blindfold simultaneous chess. I work hard to foster energy within the church network, organizing Zoom meetings every few weeks and trying to help people feel confident enough to be visible within their own congregations. Meanwhile, I focus on movement strategy—reading up on the perspectives of various thinkers. I also participate in the mass action [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) in Germany, where 3,000 people join forces to shut down gas production and arms manufacturing.
+Before OFOR concludes, I take part in a world record attempt for blindfold simultaneous chess. I work hard to build energy within the church network, organizing Zoom meetings every few weeks and trying to help people feel confident enough to be visible within their own congregations. Meanwhile, I focus on movement strategy—reading up on the perspectives of various thinkers. I also participate in the mass action [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) in Germany, where 3,000 people join forces to shut down gas production and arms manufacturing.
 
 ![Chess record](/assets/images/ofor-maj.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 
 ## June (4 blog posts)
 
-I [travel to Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html) with *Ta Tillbaka Framtiden* ("Reclaim the Future") to campaign for a billionaire tax—plainclothes police officers interrupt our singing during Magdalena Andersson’s speech. I learn that Gotland’s groundwater is under threat from Heidelberg. I continue working on [klimatkalendern.nu](klimatkalendern.nu). ![Plainclothes police interrupt my singing during Magdalena Andersson’s speech](/assets/images/almedalen-poliser.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+I [travel to Almedalen](https://blog.janiuk.se/2026/07/05/almedalen-2026.html) with *Ta Tillbaka Framtiden* ("Reclaim the Future") to campaign for a billionaire tax. Plainclothes police officers interrupt our singing during Magdalena Andersson’s speech. I learn that Gotland’s groundwater is under threat from Heidelberg Materials, a company engaged in mining for cement production. I continue working on [klimatkalendern.nu](klimatkalendern.nu). 
+
+![Plainclothes police interrupt my singing during Magdalena Andersson’s speech](/assets/images/almedalen-poliser.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ![We talked to everyone about a tax on billionaires](/assets/images/beskatta-miljardarer.jpeg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## July (2 blog posts)
 
-I [travel to Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsas.html) to put a stop to peat extraction—I was removed by the police and suspected of aggravated trespassing, if I recall correctly. Afterward, I take a week-long "activist vacation."
+I [travel to Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsas.html) to put a stop to peat extraction—I am removed by the police and suspected of aggravated trespassing, if I recall correctly. Afterward, I take a week-long "activist vacation."
 
 ![Me, on top of a peat-harvesting machine](/assets/images/grimsas-maskin-2026.jpeg){:style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -63,16 +65,16 @@ I cap off my year by traveling to Jyväskylä, Finland, to [spray-paint the offi
 
 ## October (2 blog posts)
 
-Continued work on training new volunteers for *klimatkalendern.nu*. More strategy work in preparation for a conference in December. I read ["What should the Finnish environmental movement do next?"](https://mitatulisitehda-fi.translate.goog/mita-suomen-ymparistoliikkeen-tulisi-seuraavaksi-tehda/?_x_tr_sl=fi&_x_tr_tl=en&_x_tr_hl=sv&_x_tr_pto=wapp) and meet with the authors. I establish connections with the adult education association *Bilda* and help clear up the garden behind the church in Rosengård (lots of rose bushes).
+Continued work on training new volunteers for *klimatkalendern.nu*. More strategy work in preparation for a conference in December. I read ["What should the Finnish environmental movement do next?"](https://mitatulisitehda-fi.translate.goog/mita-suomen-ymparistoliikkeen-tulisi-seuraavaksi-tehda/?_x_tr_sl=fi&_x_tr_tl=en&_x_tr_hl=sv&_x_tr_pto=wapp) and meet with the authors. I establish connections with the adult education association *Bilda* and help clear up the garden behind the local church.
 
 ## November (4 blog posts)
 
-I give a presentation to a pensioners' association about my journey as an activist. I take part in a panel discussion on full-time activism. I also participate in *ClimateExistence* at CEMUS in Uppsala. ![Lecture in Uppsala](/assets/images/climate-existence.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+I give a presentation to a pensioners' association about my journey as an activist. I take part in a panel discussion on full-time activism. I also participate in the conference [*ClimateExistence* at CEMUS](https://blog.janiuk.se/2026/11/17/climateexistence2026.html) in Uppsala. ![Lecture in Uppsala](/assets/images/climate-existence.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 
 ## December (2 blog posts)
 
-I am preparing a large part of the program for the next NCJC conference in Finland. I am also taking on a formal leadership role leading up to 2027.
+I prepare a large part of the program for the next NCJC conference in Finland. I also take on a formal leadership role in 2027.
 
 ![Selfie at Hub Feenix](/assets/images/feenix-selfie.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -80,9 +82,9 @@ I am preparing a large part of the program for the next NCJC conference in Finla
 
 That’s it—in broad strokes, at least! Keep in mind, though, that:
 * These are the most visible highlights, but far from everything. Most of the work consists of countless meetings, chats, preparations, reading, listening, and navigating emotions. 
-* I write using "I," but almost everything here was accomplished together with—and thanks to—other people. Organizing and social impact work are inherently highly social endeavors.
+* I write using "I," but almost everything here was accomplished together with and thanks to other people. Organizing and social impact work are highly social endeavors.
 
-Whether this has been good or bad—or whether I should have done something else entirely—is for you to judge. But the fact remains: I could only have accomplished a fraction of this if I had held a conventional job. I am **enormously grateful** to those who have supported me financially during 2026, as well as to those who have provided emotional support.
+Whether this has been good or bad—or whether I should have been doing something else entirely—is for you to judge. But the fact remains: I could only have accomplished a fraction of this if I had held a conventional job. I am **enormously grateful** to those who have supported me financially during 2026, as well as to those who have provided emotional support.
 
 # Help me keep going
 
