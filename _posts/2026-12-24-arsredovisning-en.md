@@ -42,7 +42,7 @@ An intense few weeks with OFOR in Stockholm. We’re making our presence felt—
 
 ## May (2 blog posts)
 
-Before OFOR concludes, I take part in a world record attempt for blindfold simultaneous chess. I work hard to build energy within the church network, organizing Zoom meetings every few weeks and trying to help people feel confident enough to be visible within their own congregations. Meanwhile, I focus on movement strategy—reading up on the perspectives of various thinkers. I also participate in the mass action [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) in Germany, where 3,000 people join forces to shut down gas production and arms manufacturing.
+As a final OFOR effort, I take part in a world record attempt for blindfold simultaneous chess. I work hard to build energy within the church network, organizing Zoom meetings every few weeks and trying to help people feel confident enough to be visible within their own congregations. Meanwhile, I focus on movement strategy—reading up on the perspectives of various thinkers. I also participate in the mass action [Ende Gelände](https://www.ende-gelaende.org/en/action-2026/) in Germany, where 3,000 people join forces to shut down gas production and arms manufacturing.
 
 ![Chess record](/assets/images/ofor-maj.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
