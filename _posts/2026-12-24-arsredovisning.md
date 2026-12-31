@@ -57,7 +57,7 @@ Jag [åker till Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsa
 
 Jag kallar samman ett gäng katoliker för att delta i Den Stora Klimatdemonstrationen i Stockholm, där 50 000 människor samlas.
 
-![Katolska Kyrkan på den stora klimatdemonstrationen](/assets/images/katoliker.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+![Katolska Kyrkan på den stora klimatdemonstrationen](/assets/images/katoliker-2026.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## September (3 bloggar)
 

@@ -65,7 +65,7 @@ I [travel to Grimsås](https://blog.janiuk.se/2026/07/28/halsning-fran-grimsas.h
 
 I gather a group of Catholics to participate in the Great Climate Demonstration in Stockholm, which draws a crowd of 50,000 people.
 
-![The Catholic Church at the Great Climate Demonstration](/assets/images/katoliker.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+![The Catholic Church at the Great Climate Demonstration](/assets/images/katoliker-2026.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## September (3 blog posts)
 
