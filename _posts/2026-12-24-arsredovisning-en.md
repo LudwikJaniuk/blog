@@ -16,11 +16,19 @@ Björn Engdahl (OP) and I [publish an appeal](https://www.katolskakyrkan.se/kyrk
 
 ## February (1 blog post)
 
-OFOR is underway. How are we going to get 50,000 votes? I spend a lot of time putting up posters. On one occasion, an middle-aged man starts threatening me, but for the most part, things go well. I travel to Falun for a camp hosted by the [Nordic Climate Justice Coalition (NCJC)](https://www.nordicclimatejustice.net/nordic-activism-news/crazy-news). I post frequently in various small Facebook groups, trying to find Catholics who care about the earth. ![OFOR posters in Limhamn](/assets/images/ofor-posters.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+OFOR is underway. How are we going to get 50,000 votes? I spend a lot of time putting up posters. On one occasion, an middle-aged man starts threatening me, but for the most part, things go well. 
+
+I travel to Falun for a camp hosted by the [Nordic Climate Justice Coalition (NCJC)](https://www.nordicclimatejustice.net/nordic-activism-news/crazy-news). I post frequently in various small Facebook groups, trying to find Catholics who care about the earth.
+
+![OFOR posters in Limhamn](/assets/images/ofor-posters.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ## March (0 blog posts)
 
-The work with OFOR is in full swing—a series of actions, both large and small, aimed at raising awareness about the referendum on peat extraction. We’re handing out leaflets, and I’m organizing a training session on how to engage with people on the street. I’m also discovering the power of call lists—a tool I plan to put to use in my church-related work throughout the year. Together with Björn, I’m hosting three online meetings for the Catholic Church in Sweden, covering the themes "Catholic Ecology," "Ecological Conversion," and "A Simpler Life." In Malmö, I take part in a demonstration titled "Don't Touch Permanent Residence Permits" (But the swedish government does proceed to revoke people's permanent residence permits).
+The work with OFOR is in full swing—a series of actions, both large and small, aimed at raising awareness about the referendum on peat extraction. We’re handing out leaflets, and I’m organizing a training session on how to engage with people on the street. I’m also discovering the power of call lists—a tool I plan to put to use in my church-related work throughout the year. 
+
+Together with Björn, I’m hosting three online meetings for the Catholic Church in Sweden, covering the themes "Catholic Ecology," "Ecological Conversion," and "A Simpler Life." 
+
+I take part in a demonstration titled "Don't Touch Permanent Residence Permits" (But the swedish government does proceed to revoke people's permanent residence permits).
 
 ![Demonstration: "Don't touch permanent residence permits"](/assets/images/permanenta-uppehallstillstandet.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
