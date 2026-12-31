@@ -88,4 +88,4 @@ Whether this has been good or bad—or whether I should have been doing somethin
 
 # Help me keep going
 
-If you would like me to continue doing similar work for another year—and if you have the means—please consider sponsoring me with a monthly contribution. This isn't charity; by supporting me, you enable me to dedicate my time to this full-time, which is a far more effective way to work. If you’re considering it—and perhaps have some questions—get in touch, and we can talk it over. Of course, you can scale back or stop whenever you like.
+If you would like me to continue doing similar work for another year—and if you have the means—please consider sponsoring me with a monthly contribution. This isn't charity; by supporting me, you enable me to dedicate myself full-time, which is a far more effective way to work. If you’re considering it—and perhaps have some questions—get in touch, and we can talk it over. Of course, you can scale back or stop whenever you like.
