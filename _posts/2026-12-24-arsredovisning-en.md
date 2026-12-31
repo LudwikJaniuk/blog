@@ -34,7 +34,9 @@ I take part in a demonstration titled "Don't Touch Permanent Residence Permits" 
 
 ## April (4 blog posts)
 
-An intense few weeks with OFOR in Stockholm. We’re making our presence felt—unfurling massive banners and carrying out media-focused actions. I’m out in the city practically every day. I also submit a motion to the annual meeting of "Caritas"—the Catholic Church’s aid organization—proposing that they invite more climate activists into the Church. The motion is approved. ![Demonstration in Stockholm](/assets/images/ofor-klattring.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+An intense few weeks with OFOR in Stockholm. We’re making our presence felt—unfurling massive banners and carrying out media-focused actions. I’m out in the city practically every day. I also submit a motion to the annual meeting of "Caritas"—the Catholic Church’s aid organization—proposing that they invite more climate activists into the Church. The motion is approved. 
+
+![Demonstration in Stockholm](/assets/images/ofor-klattring.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 ![Demonstration in Stockholm](/assets/images/ofor-stuga.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
@@ -79,7 +81,9 @@ Continued work on training new volunteers for *klimatkalendern.nu*. More strateg
 
 ## November (4 blog posts)
 
-I give a presentation to a pensioners' association about my journey as an activist. I take part in a panel discussion on full-time activism. I also participate in the conference [*ClimateExistence* at CEMUS](https://blog.janiuk.se/2026/11/17/climateexistence2026.html) in Uppsala. ![Lecture in Uppsala](/assets/images/climate-existence.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+I give a presentation to a pensioners' association about my journey as an activist. I take part in a panel discussion on full-time activism. I also participate in the conference [*ClimateExistence* at CEMUS](https://blog.janiuk.se/2026/11/17/climateexistence2026.html) in Uppsala. 
+
+![Lecture in Uppsala](/assets/images/climate-existence.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
 
 ## December (2 blog posts)
