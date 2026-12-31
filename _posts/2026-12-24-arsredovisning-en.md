@@ -71,6 +71,8 @@ I gather a group of Catholics to participate in the Great Climate Demonstration 
 
 Season of Creation! Thanks to thorough preparations throughout the year, many Catholic parishes hold celebrations and services of thanksgiving to highlight our responsibility toward the Earth. I also try my hand at door-knocking as part of the election campaign.
 
+![Harvest mass altar at st Eugenia's Church in Stockolm](/assets/images/altar.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
 I cap off my year by traveling to Jyväskylä, Finland, to [spray-paint the offices of the fossil-fuel company Neova](https://blog.janiuk.se/2026/09/05/jag-har-sprayat-ner-neovas-kontor.html) using [red, water-soluble paint](https://blog.janiuk.se/2026/09/09/dlaczego-pomalowalem-na-czerwono-biuro-neovy-sv.html) — resulting in 30 hours in police custody and an accusation of aggravated vandalism.
 
 ![Neova’s office covered in paint](/assets/images/neova-jyvaskyla.jpg){:style="display:block; margin-left:auto; margin-right:auto"}

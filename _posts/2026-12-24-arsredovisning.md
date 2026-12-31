@@ -61,7 +61,11 @@ Jag kallar samman ett gäng katoliker för att delta i Den Stora Klimatdemonstra
 
 ## September (3 bloggar)
 
-Skapelsetid! Tack vare gedigna förberedelser under året ordnar flertalet katolska församlingar firanden och tacksägelser för att uppmärksamma vårt ansvar om jorden. Jag testar att knacka dörr i valkampanjen. Jag kröner mitt år med att åka till Jyväskylä i Finland och [spraya ner fossilföretaget Neovas kontor](https://blog.janiuk.se/2026/09/05/jag-har-sprayat-ner-neovas-kontor.html) med [röd vattenlöslig färg](https://blog.janiuk.se/2026/09/09/dlaczego-pomalowalem-na-czerwono-biuro-neovy-sv.html) - 30 timmar i häkte och misstanke om grov skadegörelse.
+Skapelsetid! Tack vare gedigna förberedelser under året ordnar flertalet katolska församlingar firanden och tacksägelser för att uppmärksamma vårt ansvar om jorden. Jag testar att knacka dörr i valkampanjen. 
+
+![Tacksägelsealtare i st:a Eugenia](/assets/images/altar.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
+
+Jag kröner mitt år med att åka till Jyväskylä i Finland och [spraya ner fossilföretaget Neovas kontor](https://blog.janiuk.se/2026/09/05/jag-har-sprayat-ner-neovas-kontor.html) med [röd vattenlöslig färg](https://blog.janiuk.se/2026/09/09/dlaczego-pomalowalem-na-czerwono-biuro-neovy-sv.html) - 30 timmar i häkte och misstanke om grov skadegörelse.
 
 ![Neovas kontor nedsprayat](/assets/images/neova-jyvaskyla.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
