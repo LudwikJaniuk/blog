@@ -8,7 +8,9 @@ This has been my first year as a full-time activist, and I would like to share a
 
 ## January (1 blog post)
 
-My first month in Malmö - I move cities from my hometown of Stockholm to reduce my living costs. Preparations for the [Disobedient Referendum (OFOR)](https://olydigfolkomrostning.se/) — a major democracy project by *Återställ Våtmarker* (Restore Wetlands). I map and reach out to potential partners. Björn Engdahl (OP) and I [publish an appeal](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) throughout the Catholic Church in Sweden, stating that the pursuit of fossil fuels causes war. One of my first memories in Malmö is learning to harvest and cook seaweed.
+My first month in Malmö - I move cities from my hometown of Stockholm to reduce my living costs. Preparations for the [Disobedient Referendum (OFOR)](https://olydigfolkomrostning.se/) — a major democracy project by *Återställ Våtmarker* (Restore Wetlands). I map and reach out to potential partners. 
+
+Björn Engdahl (OP) and I [publish an appeal](https://www.katolskakyrkan.se/kyrkan-i-sverige/justitia-et-pax/sociallaran-i-praktiken/upprop-for-manniskan-och-jorden) throughout the Catholic Church in Sweden, stating that the pursuit of fossil fuels causes war. One of my first memories in Malmö is learning to harvest and cook seaweed.
 
 ![Seaweed off the Malmö shore](/assets/images/tang.jpg){:style="display:block; margin-left:auto; margin-right:auto"}
 
